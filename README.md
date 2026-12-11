@@ -28,7 +28,7 @@ bit allocation, whitening, and message packing. \
 • experiments/ — Jupyter notebooks reproducing the paper's experiments (ex0–ex7) and
 baselines. \
 • app/ — Interactive multi-robot localisation visualiser (python -m app.run). \
-• config.py — Shared experiment and quantisation parameters. \
+• config.py — Shared experiment and quantisation parameters. 
 
 ## Running the Experiments
 
