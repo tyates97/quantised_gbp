@@ -1,0 +1,1 @@
+{"scheme": "cauchy (v=1)", "tolerance": 10.0, "seed": 45, "total_bits": 1804, "iterations": 14, "converged": true, "energy": 5779.544273626879, "gt_energy": 96.25815010867043, "wall_time": 1.8186150109977461, "encode_us": 284.66871284622795, "decode_us": 81.6781183695689}

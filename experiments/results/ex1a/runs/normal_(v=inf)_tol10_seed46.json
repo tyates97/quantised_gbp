@@ -1,0 +1,1 @@
+{"scheme": "normal (v=inf)", "tolerance": 10.0, "seed": 46, "total_bits": 286, "iterations": 5, "converged": true, "energy": 13242.180941301085, "gt_energy": 447.0423542711598, "wall_time": 0.2539004349964671, "encode_us": 284.90086593889896, "decode_us": 82.65014459211073}

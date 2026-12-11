@@ -1,0 +1,1 @@
+{"scheme": "student-t (v=0.5)", "tolerance": 10.0, "seed": 44, "total_bits": 1814, "iterations": 9, "converged": true, "energy": 1215.8439699979103, "gt_energy": 412.6127904013341, "wall_time": 2.3503958910005167, "encode_us": 419.41317742323594, "decode_us": 87.950137060123}
