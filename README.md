@@ -23,12 +23,12 @@ pip install -r requirements.txt
 ## Repository Structure
 
 • quantisation/ — Core Quantised GBP encoding/decoding: predictive distributions, dynamic
-bit allocation, whitening, and message packing.
-• graph/ — Factor graph, SE(2), and multi-robot web implementations.
+bit allocation, whitening, and message packing. \
+• graph/ — Factor graph, SE(2), and multi-robot web implementations. \
 • experiments/ — Jupyter notebooks reproducing the paper's experiments (ex0–ex7) and
-baselines.
-• app/ — Interactive multi-robot localisation visualiser (python -m app.run).
-• config.py — Shared experiment and quantisation parameters.
+baselines. \
+• app/ — Interactive multi-robot localisation visualiser (python -m app.run). \
+• config.py — Shared experiment and quantisation parameters. \
 
 ## Running the Experiments
 
