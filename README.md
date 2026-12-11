@@ -32,10 +32,10 @@ baselines. \
 
 ## Running the Experiments
 
-• Synthetic experiments (ex0–ex5) run directly in Jupyter with no external data.
-• Dataset experiments (ex6–ex7):
-  • ex6_mr_clam_dataset.ipynb: Download the UTIAS MR.CLAM dataset
-  http://asrl.utias.utoronto.ca/datasets/mrclam/ and place it in experiments/data/ex6/.
-  • ex7_pose_graph_datasets.ipynb: Place the 2D pose-graph .g2o datasets (intel, fr079,
+• Synthetic experiments (ex0–ex5) run directly in Jupyter with no external data. \
+• Dataset experiments (ex6–ex7): \
+<space><space>1. ex6_mr_clam_dataset.ipynb: Download the UTIAS MR.CLAM dataset
+  http://asrl.utias.utoronto.ca/datasets/mrclam/ and place it in experiments/data/ex6/. \
+<space><space>2. ex7_pose_graph_datasets.ipynb: Place the 2D pose-graph .g2o datasets (intel, fr079,
   frh, csail, mit) in experiments/data/ex7/, downloadable at https://lucacarlone.mit.edu/datasets/
 
